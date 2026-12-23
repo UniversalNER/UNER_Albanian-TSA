@@ -1,0 +1,1102 @@
+# sent_id = as-test-01
+# text = Në fushën kulturore , gjëja më e dukshme asokohe ishte zhvillimi i mendimeve metafizike .
+1	Në	O	-	-
+2	fushën	O	-	-
+3	kulturore	O	-	-
+4	,	O	-	-
+5	gjëja	O	-	-
+6	më	O	-	-
+7	e	O	-	-
+8	dukshme	O	-	-
+9	asokohe	O	-	-
+10	ishte	O	-	-
+11	zhvillimi	O	-	-
+12	i	O	-	-
+13	mendimeve	O	-	-
+14	metafizike	O	-	-
+15	.	O	-	-
+
+# sent_id = as-test-02
+# text = Në atë periudhë , kanë qenë shumë të dendura lidhjet e Kinës me vende të tjera , si me Japoninë dhe Korenë .
+1	Në	O	-	-
+2	atë	O	-	-
+3	periudhë	O	-	-
+4	,	O	-	-
+5	kanë	O	-	-
+6	qenë	O	-	-
+7	shumë	O	-	-
+8	të	O	-	-
+9	dendura	O	-	-
+10	lidhjet	O	-	-
+11	e	O	-	-
+12	Kinës	B-LOC	-	both
+13	me	O	-	-
+14	vende	O	-	-
+15	të	O	-	-
+16	tjera	O	-	-
+17	,	O	-	-
+18	si	O	-	-
+19	me	O	-	-
+20	Japoninë	B-LOC	-	both
+21	dhe	O	-	-
+22	Korenë	B-LOC	-	both
+23	.	O	-	-
+
+# sent_id = as-test-03
+# text = Mosmarrëveshja me politikat e restaurimit pjesërisht çoi tek ngritja e lëvizjeve liberale , të cilat kërkonin bashkim dhe liri .
+1	Mosmarrëveshja	O	-	-
+2	me	O	-	-
+3	politikat	O	-	-
+4	e	O	-	-
+5	restaurimit	O	-	-
+6	pjesërisht	O	-	-
+7	çoi	O	-	-
+8	tek	O	-	-
+9	ngritja	O	-	-
+10	e	O	-	-
+11	lëvizjeve	O	-	-
+12	liberale	O	-	-
+13	,	O	-	-
+14	të	O	-	-
+15	cilat	O	-	-
+16	kërkonin	O	-	-
+17	bashkim	O	-	-
+18	dhe	O	-	-
+19	liri	O	-	-
+20	.	O	-	-
+
+# sent_id = as-test-04
+# text = Shpëtim Çuçka është një ndër përkthyesit më të njohur dhe më të rëndësishëm në Shqipëri .
+1	Shpëtim	B-PER	-	both
+2	Çuçka	I-PER	-	both
+3	është	O	-	-
+4	një	O	-	-
+5	ndër	O	-	-
+6	përkthyesit	O	-	-
+7	më	O	-	-
+8	të	O	-	-
+9	njohur	O	-	-
+10	dhe	O	-	-
+11	më	O	-	-
+12	të	O	-	-
+13	rëndësishëm	O	-	-
+14	në	O	-	-
+15	Shqipëri	B-LOC	-	both
+16	.	O	-	-
+
+# sent_id = as-test-05
+# text = Ishulli ishte vend kelt deri sa ra nën pushtimin e Norsëve më 1079 .
+1	Ishulli	O	-	-
+2	ishte	O	-	-
+3	vend	O	-	-
+4	kelt	O	-	-
+5	deri	O	-	-
+6	sa	O	-	-
+7	ra	O	-	-
+8	nën	O	-	-
+9	pushtimin	O	-	-
+10	e	O	-	-
+11	Norsëve	O	-	-
+12	më	O	-	-
+13	1079	O	-	-
+14	.	O	-	-
+
+# sent_id = as-test-06
+# text = Ishulli i Manit s' është pjesë e Bashkimit Evropian .
+1	Ishulli	B-LOC	-	both
+2	i	I-LOC	-	both
+3	Manit	I-LOC	-	both
+4	s'	O	-	-
+5	është	O	-	-
+6	pjesë	O	-	-
+7	e	O	-	-
+8	Bashkimit	B-ORG	-	both
+9	Evropian	I-ORG	-	both
+10	.	O	-	-
+
+# sent_id = as-test-07
+# text = Këto lidhje të ndërsjella kanë arritur deri në ditët e sotme , madje duke u intensifikuar në të gjitha drejtimet .
+1	Këto	O	-	-
+2	lidhje	O	-	-
+3	të	O	-	-
+4	ndërsjella	O	-	-
+5	kanë	O	-	-
+6	arritur	O	-	-
+7	deri	O	-	-
+8	në	O	-	-
+9	ditët	O	-	-
+10	e	O	-	-
+11	sotme	O	-	-
+12	,	O	-	-
+13	madje	O	-	-
+14	duke	O	-	-
+15	u	O	-	-
+16	intensifikuar	O	-	-
+17	në	O	-	-
+18	të	O	-	-
+19	gjitha	O	-	-
+20	drejtimet	O	-	-
+21	.	O	-	-
+
+# sent_id = as-test-08
+# text = Interesi për gjuhën gjermane në Shqipëri ka qenë përherë i madh .
+1	Interesi	O	-	-
+2	për	O	-	-
+3	gjuhën	O	-	-
+4	gjermane	O	-	-
+5	në	O	-	-
+6	Shqipëri	B-LOC	-	both
+7	ka	O	-	-
+8	qenë	O	-	-
+9	përherë	O	-	-
+10	i	O	-	-
+11	madh	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-09
+# text = Për një klasifikim të tillë kishte pikënisje të mjaftueshme .
+1	Për	O	-	-
+2	një	O	-	-
+3	klasifikim	O	-	-
+4	të	O	-	-
+5	tillë	O	-	-
+6	kishte	O	-	-
+7	pikënisje	O	-	-
+8	të	O	-	-
+9	mjaftueshme	O	-	-
+10	.	O	-	-
+
+# sent_id = as-test-10
+# text = Shpesh këto rryma janë krijuar dhe bartur nga misionarët .
+1	Shpesh	O	-	-
+2	këto	O	-	-
+3	rryma	O	-	-
+4	janë	O	-	-
+5	krijuar	O	-	-
+6	dhe	O	-	-
+7	bartur	O	-	-
+8	nga	O	-	-
+9	misionarët	O	-	-
+10	.	O	-	-
+
+# sent_id = as-test-11
+# text = Gjuha greke mban një vend të rëndësishëm në historitë e Evropës .
+1	Gjuha	O	-	-
+2	greke	O	-	-
+3	mban	O	-	-
+4	një	O	-	-
+5	vend	O	-	-
+6	të	O	-	-
+7	rëndësishëm	O	-	-
+8	në	O	-	-
+9	historitë	O	-	-
+10	e	O	-	-
+11	Evropës	B-LOC	-	both
+12	.	O	-	-
+
+# sent_id = as-test-12
+# text = Britania e Madhe ka pasur shumë ndikim në zhvillimin e kinematografisë .
+1	Britania	B-LOC	-	both
+2	e	I-LOC	-	both
+3	Madhe	I-LOC	-	both
+4	ka	O	-	-
+5	pasur	O	-	-
+6	shumë	O	-	-
+7	ndikim	O	-	-
+8	në	O	-	-
+9	zhvillimin	O	-	-
+10	e	O	-	-
+11	kinematografisë	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-13
+# text = Poeti dhe dramaturgu i njohur Anglez William Shakespeare njihet si dramaturgu më i madh i të gjitha kohërave .
+1	Poeti	O	-	-
+2	dhe	O	-	-
+3	dramaturgu	O	-	-
+4	i	O	-	-
+5	njohur	O	-	-
+6	Anglez	O	-	-
+7	William	B-PER	-	both
+8	Shakespeare	I-PER	-	both
+9	njihet	O	-	-
+10	si	O	-	-
+11	dramaturgu	O	-	-
+12	më	O	-	-
+13	i	O	-	-
+14	madh	O	-	-
+15	i	O	-	-
+16	të	O	-	-
+17	gjitha	O	-	-
+18	kohërave	O	-	-
+19	.	O	-	-
+
+# sent_id = as-test-14
+# text = Shtëpitë që janë vendbanim i personave mbi 70 vjeç nuk mirren parasysh .
+1	Shtëpitë	O	-	-
+2	që	O	-	-
+3	janë	O	-	-
+4	vendbanim	O	-	-
+5	i	O	-	-
+6	personave	O	-	-
+7	mbi	O	-	-
+8	70	O	-	-
+9	vjeç	O	-	-
+10	nuk	O	-	-
+11	mirren	O	-	-
+12	parasysh	O	-	-
+13	.	O	-	-
+
+# sent_id = as-test-15
+# text = Karakteristikë kryesore e kësaj kulture është mbledhja e vetive më të avancuara të shoqërive njerëzore .
+1	Karakteristikë	O	-	-
+2	kryesore	O	-	-
+3	e	O	-	-
+4	kësaj	O	-	-
+5	kulture	O	-	-
+6	është	O	-	-
+7	mbledhja	O	-	-
+8	e	O	-	-
+9	vetive	O	-	-
+10	më	O	-	-
+11	të	O	-	-
+12	avancuara	O	-	-
+13	të	O	-	-
+14	shoqërive	O	-	-
+15	njerëzore	O	-	-
+16	.	O	-	-
+
+# sent_id = as-test-16
+# text = Format e emërimit të qytetit kanë ndryshuar gjatë shekujve .
+1	Format	O	-	-
+2	e	O	-	-
+3	emërimit	O	-	-
+4	të	O	-	-
+5	qytetit	O	-	-
+6	kanë	O	-	-
+7	ndryshuar	O	-	-
+8	gjatë	O	-	-
+9	shekujve	O	-	-
+10	.	O	-	-
+
+# sent_id = as-test-17
+# text = Buka dhe bulmeti janë të rëndësishme në kuzhinën kosovare .
+1	Buka	O	-	-
+2	dhe	O	-	-
+3	bulmeti	O	-	-
+4	janë	O	-	-
+5	të	O	-	-
+6	rëndësishme	O	-	-
+7	në	O	-	-
+8	kuzhinën	O	-	-
+9	kosovare	O	-	-
+10	.	O	-	-
+
+# sent_id = as-test-18
+# text = Dashuria mund të kuptohet edhe si një përkujdesje ose vlerësim i thellë .
+1	Dashuria	O	-	-
+2	mund	O	-	-
+3	të	O	-	-
+4	kuptohet	O	-	-
+5	edhe	O	-	-
+6	si	O	-	-
+7	një	O	-	-
+8	përkujdesje	O	-	-
+9	ose	O	-	-
+10	vlerësim	O	-	-
+11	i	O	-	-
+12	thellë	O	-	-
+13	.	O	-	-
+
+# sent_id = as-test-19
+# text = Dashuria mendohet zakonisht e pamundshme të përkufizohet .
+1	Dashuria	O	-	-
+2	mendohet	O	-	-
+3	zakonisht	O	-	-
+4	e	O	-	-
+5	pamundshme	O	-	-
+6	të	O	-	-
+7	përkufizohet	O	-	-
+8	.	O	-	-
+
+# sent_id = as-test-20
+# text = Disa madje e mohojnë qenësinë e saj .
+1	Disa	O	-	-
+2	madje	O	-	-
+3	e	O	-	-
+4	mohojnë	O	-	-
+5	qenësinë	O	-	-
+6	e	O	-	-
+7	saj	O	-	-
+8	.	O	-	-
+
+# sent_id = as-test-21
+# text = Cilat janë mënyrat për të dashuruar dhe cila është fuqia për të dashuruar ?
+1	Cilat	O	-	-
+2	janë	O	-	-
+3	mënyrat	O	-	-
+4	për	O	-	-
+5	të	O	-	-
+6	dashuruar	O	-	-
+7	dhe	O	-	-
+8	cila	O	-	-
+9	është	O	-	-
+10	fuqia	O	-	-
+11	për	O	-	-
+12	të	O	-	-
+13	dashuruar	O	-	-
+14	?	O	-	-
+
+# sent_id = as-test-22
+# text = Dëgjojmë lajmet dhe lexojmë artikujt që na japin statistika për të vdekurit në luftë .
+1	Dëgjojmë	O	-	-
+2	lajmet	O	-	-
+3	dhe	O	-	-
+4	lexojmë	O	-	-
+5	artikujt	O	-	-
+6	që	O	-	-
+7	na	O	-	-
+8	japin	O	-	-
+9	statistika	O	-	-
+10	për	O	-	-
+11	të	O	-	-
+12	vdekurit	O	-	-
+13	në	O	-	-
+14	luftë	O	-	-
+15	.	O	-	-
+
+# sent_id = as-test-23
+# text = Disa filozofë parashtrojnë çështjen morale të lumturisë dhe e identifikojnë me kënaqësitë .
+1	Disa	O	-	-
+2	filozofë	O	-	-
+3	parashtrojnë	O	-	-
+4	çështjen	O	-	-
+5	morale	O	-	-
+6	të	O	-	-
+7	lumturisë	O	-	-
+8	dhe	O	-	-
+9	e	O	-	-
+10	identifikojnë	O	-	-
+11	me	O	-	-
+12	kënaqësitë	O	-	-
+13	.	O	-	-
+
+# sent_id = as-test-24
+# text = Kam kujdesin të përmend se lumturia është kuptim abstrakt dhe personal .
+1	Kam	O	-	-
+2	kujdesin	O	-	-
+3	të	O	-	-
+4	përmend	O	-	-
+5	se	O	-	-
+6	lumturia	O	-	-
+7	është	O	-	-
+8	kuptim	O	-	-
+9	abstrakt	O	-	-
+10	dhe	O	-	-
+11	personal	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-25
+# text = Një shoqëri e caktuar mund të përshkruhet si shuma e përgjithshme e këtyre marrëdhënieve midis përbërësit e saj .
+1	Një	O	-	-
+2	shoqëri	O	-	-
+3	e	O	-	-
+4	caktuar	O	-	-
+5	mund	O	-	-
+6	të	O	-	-
+7	përshkruhet	O	-	-
+8	si	O	-	-
+9	shuma	O	-	-
+10	e	O	-	-
+11	përgjithshme	O	-	-
+12	e	O	-	-
+13	këtyre	O	-	-
+14	marrëdhënieve	O	-	-
+15	midis	O	-	-
+16	përbërësit	O	-	-
+17	e	O	-	-
+18	saj	O	-	-
+19	.	O	-	-
+
+# sent_id = as-test-26
+# text = Këto struktura mund të kenë shkallë të ndryshme të pushtetit politik .
+1	Këto	O	-	-
+2	struktura	O	-	-
+3	mund	O	-	-
+4	të	O	-	-
+5	kenë	O	-	-
+6	shkallë	O	-	-
+7	të	O	-	-
+8	ndryshme	O	-	-
+9	të	O	-	-
+10	pushtetit	O	-	-
+11	politik	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-27
+# text = Me kalimin e kohës , disa kultura kanë përparuar drejt formave më komplekse të organizimit dhe kontrollit .
+1	Me	O	-	-
+2	kalimin	O	-	-
+3	e	O	-	-
+4	kohës	O	-	-
+5	,	O	-	-
+6	disa	O	-	-
+7	kultura	O	-	-
+8	kanë	O	-	-
+9	përparuar	O	-	-
+10	drejt	O	-	-
+11	formave	O	-	-
+12	më	O	-	-
+13	komplekse	O	-	-
+14	të	O	-	-
+15	organizimit	O	-	-
+16	dhe	O	-	-
+17	kontrollit	O	-	-
+18	.	O	-	-
+
+# sent_id = as-test-28
+# text = Qytetet u shndërruan në shtete të qytetit dhe shtete kombëtare .
+1	Qytetet	O	-	-
+2	u	O	-	-
+3	shndërruan	O	-	-
+4	në	O	-	-
+5	shtete	O	-	-
+6	të	O	-	-
+7	qytetit	O	-	-
+8	dhe	O	-	-
+9	shtete	O	-	-
+10	kombëtare	O	-	-
+11	.	O	-	-
+
+# sent_id = as-test-29
+# text = Evolucioni shoqëror si një fenomen ka në vete elemente të caktuara që mund të dëmtojnë popullsinë që shërben .
+1	Evolucioni	O	-	-
+2	shoqëror	O	-	-
+3	si	O	-	-
+4	një	O	-	-
+5	fenomen	O	-	-
+6	ka	O	-	-
+7	në	O	-	-
+8	vete	O	-	-
+9	elemente	O	-	-
+10	të	O	-	-
+11	caktuara	O	-	-
+12	që	O	-	-
+13	mund	O	-	-
+14	të	O	-	-
+15	dëmtojnë	O	-	-
+16	popullsinë	O	-	-
+17	që	O	-	-
+18	shërben	O	-	-
+19	.	O	-	-
+
+# sent_id = as-test-30
+# text = Ata në përgjithësi përbëhen nga më pak se 60 njerëz dhe rrallë tejkalojnë 100 .
+1	Ata	O	-	-
+2	në	O	-	-
+3	përgjithësi	O	-	-
+4	përbëhen	O	-	-
+5	nga	O	-	-
+6	më	O	-	-
+7	pak	O	-	-
+8	se	O	-	-
+9	60	O	-	-
+10	njerëz	O	-	-
+11	dhe	O	-	-
+12	rrallë	O	-	-
+13	tejkalojnë	O	-	-
+14	100	O	-	-
+15	.	O	-	-
+
+# sent_id = as-test-31
+# text = Familja formon njësinë kryesore sociale , ku shumica e anëtarëve janë të lidhur me lindje ose martesë .
+1	Familja	O	-	-
+2	formon	O	-	-
+3	njësinë	O	-	-
+4	kryesore	O	-	-
+5	sociale	O	-	-
+6	,	O	-	-
+7	ku	O	-	-
+8	shumica	O	-	-
+9	e	O	-	-
+10	anëtarëve	O	-	-
+11	janë	O	-	-
+12	të	O	-	-
+13	lidhur	O	-	-
+14	me	O	-	-
+15	lindje	O	-	-
+16	ose	O	-	-
+17	martesë	O	-	-
+18	.	O	-	-
+
+# sent_id = as-test-32
+# text = Prodhimi i mallrave nxit tregtinë .
+1	Prodhimi	O	-	-
+2	i	O	-	-
+3	mallrave	O	-	-
+4	nxit	O	-	-
+5	tregtinë	O	-	-
+6	.	O	-	-
+
+# sent_id = as-test-33
+# text = Për shembull , disa njerëz prodhojnë mjete , armë dhe bizhuteri .
+1	Për	O	-	-
+2	shembull	O	-	-
+3	,	O	-	-
+4	disa	O	-	-
+5	njerëz	O	-	-
+6	prodhojnë	O	-	-
+7	mjete	O	-	-
+8	,	O	-	-
+9	armë	O	-	-
+10	dhe	O	-	-
+11	bizhuteri	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-34
+# text = Kalimi i pronës nga një brez në tjetrin ndihmon në centralizimin e pasurisë dhe të fuqisë .
+1	Kalimi	O	-	-
+2	i	O	-	-
+3	pronës	O	-	-
+4	nga	O	-	-
+5	një	O	-	-
+6	brez	O	-	-
+7	në	O	-	-
+8	tjetrin	O	-	-
+9	ndihmon	O	-	-
+10	në	O	-	-
+11	centralizimin	O	-	-
+12	e	O	-	-
+13	pasurisë	O	-	-
+14	dhe	O	-	-
+15	të	O	-	-
+16	fuqisë	O	-	-
+17	.	O	-	-
+
+# sent_id = as-test-35
+# text = Pastoristët jetojnë një jetë nomade , duke lëvizur kopetë e tyre nga një kullotë në një tjetër .
+1	Pastoristët	O	-	-
+2	jetojnë	O	-	-
+3	një	O	-	-
+4	jetë	O	-	-
+5	nomade	O	-	-
+6	,	O	-	-
+7	duke	O	-	-
+8	lëvizur	O	-	-
+9	kopetë	O	-	-
+10	e	O	-	-
+11	tyre	O	-	-
+12	nga	O	-	-
+13	një	O	-	-
+14	kullotë	O	-	-
+15	në	O	-	-
+16	një	O	-	-
+17	tjetër	O	-	-
+18	.	O	-	-
+
+# sent_id = as-test-36
+# text = Frutat dhe perimet e rritura në parcelat e kopshteve që janë pastruar nga xhungla apo pylli , sigurojnë burimin kryesor të ushqimit .
+1	Frutat	O	-	-
+2	dhe	O	-	-
+3	perimet	O	-	-
+4	e	O	-	-
+5	rritura	O	-	-
+6	në	O	-	-
+7	parcelat	O	-	-
+8	e	O	-	-
+9	kopshteve	O	-	-
+10	që	O	-	-
+11	janë	O	-	-
+12	pastruar	O	-	-
+13	nga	O	-	-
+14	xhungla	O	-	-
+15	apo	O	-	-
+16	pylli	O	-	-
+17	,	O	-	-
+18	sigurojnë	O	-	-
+19	burimin	O	-	-
+20	kryesor	O	-	-
+21	të	O	-	-
+22	ushqimit	O	-	-
+23	.	O	-	-
+
+# sent_id = as-test-37
+# text = Kjo u lejon atyre të ndërtojnë fshatra moderne dhe të përhershme .
+1	Kjo	O	-	-
+2	u	O	-	-
+3	lejon	O	-	-
+4	atyre	O	-	-
+5	të	O	-	-
+6	ndërtojnë	O	-	-
+7	fshatra	O	-	-
+8	moderne	O	-	-
+9	dhe	O	-	-
+10	të	O	-	-
+11	përhershme	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-38
+# text = Ata mund të kthehen në vendin origjinal disa vite më vonë dhe të fillojnë procesin përsëri .
+1	Ata	O	-	-
+2	mund	O	-	-
+3	të	O	-	-
+4	kthehen	O	-	-
+5	në	O	-	-
+6	vendin	O	-	-
+7	origjinal	O	-	-
+8	disa	O	-	-
+9	vite	O	-	-
+10	më	O	-	-
+11	vonë	O	-	-
+12	dhe	O	-	-
+13	të	O	-	-
+14	fillojnë	O	-	-
+15	procesin	O	-	-
+16	përsëri	O	-	-
+17	.	O	-	-
+
+# sent_id = as-test-39
+# text = Megjithatë , pasi dyqanet ushqimore u përmirësuan dhe gratë morën role më të vogla në sigurimin e ushqimit për familjen , ato gjithnjë e më shumë u nënshtruan tek burrat .
+1	Megjithatë	O	-	-
+2	,	O	-	-
+3	pasi	O	-	-
+4	dyqanet	O	-	-
+5	ushqimore	O	-	-
+6	u	O	-	-
+7	përmirësuan	O	-	-
+8	dhe	O	-	-
+9	gratë	O	-	-
+10	morën	O	-	-
+11	role	O	-	-
+12	më	O	-	-
+13	të	O	-	-
+14	vogla	O	-	-
+15	në	O	-	-
+16	sigurimin	O	-	-
+17	e	O	-	-
+18	ushqimit	O	-	-
+19	për	O	-	-
+20	familjen	O	-	-
+21	,	O	-	-
+22	ato	O	-	-
+23	gjithnjë	O	-	-
+24	e	O	-	-
+25	më	O	-	-
+26	shumë	O	-	-
+27	u	O	-	-
+28	nënshtruan	O	-	-
+29	tek	O	-	-
+30	burrat	O	-	-
+31	.	O	-	-
+
+# sent_id = as-test-40
+# text = Edhe një herë , popullsia u rrit shumë .
+1	Edhe	O	-	-
+2	një	O	-	-
+3	herë	O	-	-
+4	,	O	-	-
+5	popullsia	O	-	-
+6	u	O	-	-
+7	rrit	O	-	-
+8	shumë	O	-	-
+9	.	O	-	-
+
+# sent_id = as-test-41
+# text = Këtu politikat janë të orientuara drejt nxitjes së një ekonomie dixhitale të hapur .
+1	Këtu	O	-	-
+2	politikat	O	-	-
+3	janë	O	-	-
+4	të	O	-	-
+5	orientuara	O	-	-
+6	drejt	O	-	-
+7	nxitjes	O	-	-
+8	së	O	-	-
+9	një	O	-	-
+10	ekonomie	O	-	-
+11	dixhitale	O	-	-
+12	të	O	-	-
+13	hapur	O	-	-
+14	.	O	-	-
+
+# sent_id = as-test-42
+# text = Ai e përshkruan mendjen njerëzore si një pllakë shkrimi të pashkruar mbi të cilën mund të shkruhen të gjitha përvojat jetësore .
+1	Ai	O	-	-
+2	e	O	-	-
+3	përshkruan	O	-	-
+4	mendjen	O	-	-
+5	njerëzore	O	-	-
+6	si	O	-	-
+7	një	O	-	-
+8	pllakë	O	-	-
+9	shkrimi	O	-	-
+10	të	O	-	-
+11	pashkruar	O	-	-
+12	mbi	O	-	-
+13	të	O	-	-
+14	cilën	O	-	-
+15	mund	O	-	-
+16	të	O	-	-
+17	shkruhen	O	-	-
+18	të	O	-	-
+19	gjitha	O	-	-
+20	përvojat	O	-	-
+21	jetësore	O	-	-
+22	.	O	-	-
+
+# sent_id = as-test-43
+# text = Me këto përfshirje është mundësuar shpjegimi i ndryshimit të marrëdhënieve në drejtimet dhe funksionin e kohës .
+1	Me	O	-	-
+2	këto	O	-	-
+3	përfshirje	O	-	-
+4	është	O	-	-
+5	mundësuar	O	-	-
+6	shpjegimi	O	-	-
+7	i	O	-	-
+8	ndryshimit	O	-	-
+9	të	O	-	-
+10	marrëdhënieve	O	-	-
+11	në	O	-	-
+12	drejtimet	O	-	-
+13	dhe	O	-	-
+14	funksionin	O	-	-
+15	e	O	-	-
+16	kohës	O	-	-
+17	.	O	-	-
+
+# sent_id = as-test-44
+# text = Problemet emocionale nganjëherë mund të ndikojnë në një individ në një mënyrë negative dhe prandaj ekziston psikoanaliza për të ndihmuar njerëzit me këtë lloj problemi .
+1	Problemet	O	-	-
+2	emocionale	O	-	-
+3	nganjëherë	O	-	-
+4	mund	O	-	-
+5	të	O	-	-
+6	ndikojnë	O	-	-
+7	në	O	-	-
+8	një	O	-	-
+9	individ	O	-	-
+10	në	O	-	-
+11	një	O	-	-
+12	mënyrë	O	-	-
+13	negative	O	-	-
+14	dhe	O	-	-
+15	prandaj	O	-	-
+16	ekziston	O	-	-
+17	psikoanaliza	O	-	-
+18	për	O	-	-
+19	të	O	-	-
+20	ndihmuar	O	-	-
+21	njerëzit	O	-	-
+22	me	O	-	-
+23	këtë	O	-	-
+24	lloj	O	-	-
+25	problemi	O	-	-
+26	.	O	-	-
+
+# sent_id = as-test-45
+# text = Megjithatë anketimi është një mjet shkencor popullor në shkencat sociale dhe në shkencat e sjelljes .
+1	Megjithatë	O	-	-
+2	anketimi	O	-	-
+3	është	O	-	-
+4	një	O	-	-
+5	mjet	O	-	-
+6	shkencor	O	-	-
+7	popullor	O	-	-
+8	në	O	-	-
+9	shkencat	O	-	-
+10	sociale	O	-	-
+11	dhe	O	-	-
+12	në	O	-	-
+13	shkencat	O	-	-
+14	e	O	-	-
+15	sjelljes	O	-	-
+16	.	O	-	-
+
+# sent_id = as-test-46
+# text = Qëndrimet kanë përbërës emocionalë , sjellorë dhe kognitivë .
+1	Qëndrimet	O	-	-
+2	kanë	O	-	-
+3	përbërës	O	-	-
+4	emocionalë	O	-	-
+5	,	O	-	-
+6	sjellorë	O	-	-
+7	dhe	O	-	-
+8	kognitivë	O	-	-
+9	.	O	-	-
+
+# sent_id = as-test-47
+# text = Paragjykimet s' i përshtaten me lehtësi informacionit ose përvojave të reja .
+1	Paragjykimet	O	-	-
+2	s'	O	-	-
+3	i	O	-	-
+4	përshtaten	O	-	-
+5	me	O	-	-
+6	lehtësi	O	-	-
+7	informacionit	O	-	-
+8	ose	O	-	-
+9	përvojave	O	-	-
+10	të	O	-	-
+11	reja	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-48
+# text = Ky lloj i familjes është i përhapur në vendet ku femrat kanë burime për t' i rritur fëmijët .
+1	Ky	O	-	-
+2	lloj	O	-	-
+3	i	O	-	-
+4	familjes	O	-	-
+5	është	O	-	-
+6	i	O	-	-
+7	përhapur	O	-	-
+8	në	O	-	-
+9	vendet	O	-	-
+10	ku	O	-	-
+11	femrat	O	-	-
+12	kanë	O	-	-
+13	burime	O	-	-
+14	për	O	-	-
+15	t'	O	-	-
+16	i	O	-	-
+17	rritur	O	-	-
+18	fëmijët	O	-	-
+19	.	O	-	-
+
+# sent_id = as-test-49
+# text = Kjo dispozitë duhet të zbatohet në mënyrë të plotë ndaj cilitdo person .
+1	Kjo	O	-	-
+2	dispozitë	O	-	-
+3	duhet	O	-	-
+4	të	O	-	-
+5	zbatohet	O	-	-
+6	në	O	-	-
+7	mënyrë	O	-	-
+8	të	O	-	-
+9	plotë	O	-	-
+10	ndaj	O	-	-
+11	cilitdo	O	-	-
+12	person	O	-	-
+13	.	O	-	-
+
+# sent_id = as-test-50
+# text = Ata janë të vetmit anëtarë që kanë mbijetuar prej gjinisë Homo .
+1	Ata	O	-	-
+2	janë	O	-	-
+3	të	O	-	-
+4	vetmit	O	-	-
+5	anëtarë	O	-	-
+6	që	O	-	-
+7	kanë	O	-	-
+8	mbijetuar	O	-	-
+9	prej	O	-	-
+10	gjinisë	O	-	-
+11	Homo	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-51
+# text = Evolucioni i njeriut karakterizohet nga një numër i rëndësishëm ndryshimesh morfologjike , fiziologjike dhe të sjelljes .
+1	Evolucioni	O	-	-
+2	i	O	-	-
+3	njeriut	O	-	-
+4	karakterizohet	O	-	-
+5	nga	O	-	-
+6	një	O	-	-
+7	numër	O	-	-
+8	i	O	-	-
+9	rëndësishëm	O	-	-
+10	ndryshimesh	O	-	-
+11	morfologjike	O	-	-
+12	,	O	-	-
+13	fiziologjike	O	-	-
+14	dhe	O	-	-
+15	të	O	-	-
+16	sjelljes	O	-	-
+17	.	O	-	-
+
+# sent_id = as-test-52
+# text = Bujqësia nxiti tregtinë dhe bashkëpunimin dhe krijoi një shoqëri komplekse .
+1	Bujqësia	O	-	-
+2	nxiti	O	-	-
+3	tregtinë	O	-	-
+4	dhe	O	-	-
+5	bashkëpunimin	O	-	-
+6	dhe	O	-	-
+7	krijoi	O	-	-
+8	një	O	-	-
+9	shoqëri	O	-	-
+10	komplekse	O	-	-
+11	.	O	-	-
+
+# sent_id = as-test-53
+# text = Forcat ushtarake u formuan për mbrojtje dhe qeveria për administrim .
+1	Forcat	O	-	-
+2	ushtarake	O	-	-
+3	u	O	-	-
+4	formuan	O	-	-
+5	për	O	-	-
+6	mbrojtje	O	-	-
+7	dhe	O	-	-
+8	qeveria	O	-	-
+9	për	O	-	-
+10	administrim	O	-	-
+11	.	O	-	-
+
+# sent_id = as-test-54
+# text = Ngjyra e lëkurës së njeriut përcaktohet nga prezenca e pigmentit të melaninës .
+1	Ngjyra	O	-	-
+2	e	O	-	-
+3	lëkurës	O	-	-
+4	së	O	-	-
+5	njeriut	O	-	-
+6	përcaktohet	O	-	-
+7	nga	O	-	-
+8	prezenca	O	-	-
+9	e	O	-	-
+10	pigmentit	O	-	-
+11	të	O	-	-
+12	melaninës	O	-	-
+13	.	O	-	-
+
+# sent_id = as-test-55
+# text = Momentalisht , me anë të shfrytëzimit të tokës , djegies së karburanteve fosile dhe ndotjes , mendohet se njerëzit janë shkaktarët kryesorë të ngrohjes globale .
+1	Momentalisht	O	-	-
+2	,	O	-	-
+3	me	O	-	-
+4	anë	O	-	-
+5	të	O	-	-
+6	shfrytëzimit	O	-	-
+7	të	O	-	-
+8	tokës	O	-	-
+9	,	O	-	-
+10	djegies	O	-	-
+11	së	O	-	-
+12	karburanteve	O	-	-
+13	fosile	O	-	-
+14	dhe	O	-	-
+15	ndotjes	O	-	-
+16	,	O	-	-
+17	mendohet	O	-	-
+18	se	O	-	-
+19	njerëzit	O	-	-
+20	janë	O	-	-
+21	shkaktarët	O	-	-
+22	kryesorë	O	-	-
+23	të	O	-	-
+24	ngrohjes	O	-	-
+25	globale	O	-	-
+26	.	O	-	-
+
+# sent_id = as-test-56
+# text = Në këtë institucion të psikologjisë së aplikuar , Djui u përpoq për jetësimin e pikëpamjeve të tij pedagogjike .
+1	Në	O	-	-
+2	këtë	O	-	-
+3	institucion	O	-	-
+4	të	O	-	-
+5	psikologjisë	O	-	-
+6	së	O	-	-
+7	aplikuar	O	-	-
+8	,	O	-	-
+9	Djui	B-PER	-	both
+10	u	O	-	-
+11	përpoq	O	-	-
+12	për	O	-	-
+13	jetësimin	O	-	-
+14	e	O	-	-
+15	pikëpamjeve	O	-	-
+16	të	O	-	-
+17	tij	O	-	-
+18	pedagogjike	O	-	-
+19	.	O	-	-
+
+# sent_id = as-test-57
+# text = Është detyra e cilitdo personi të interesuar për edukimin , të këmbëngulë që shkolla të kthehet në instrumentin parësor .
+1	Është	O	-	-
+2	detyra	O	-	-
+3	e	O	-	-
+4	cilitdo	O	-	-
+5	personi	O	-	-
+6	të	O	-	-
+7	interesuar	O	-	-
+8	për	O	-	-
+9	edukimin	O	-	-
+10	,	O	-	-
+11	të	O	-	-
+12	këmbëngulë	O	-	-
+13	që	O	-	-
+14	shkolla	O	-	-
+15	të	O	-	-
+16	kthehet	O	-	-
+17	në	O	-	-
+18	instrumentin	O	-	-
+19	parësor	O	-	-
+20	.	O	-	-
+
+# sent_id = as-test-58
+# text = Ky edukim konsiston në radhë të parë në transmetimin përmes komunikimit .
+1	Ky	O	-	-
+2	edukim	O	-	-
+3	konsiston	O	-	-
+4	në	O	-	-
+5	radhë	O	-	-
+6	të	O	-	-
+7	parë	O	-	-
+8	në	O	-	-
+9	transmetimin	O	-	-
+10	përmes	O	-	-
+11	komunikimit	O	-	-
+12	.	O	-	-
+
+# sent_id = as-test-59
+# text = Në këtë kuadër , ai theksonte rëndësinë dhe përparësitë që ka edukimi dhe arsimimi jashtëinstitucional , siç janë karakteri i drejtpërdrejtë i tij , vitaliteti dhe efikasiteti i tij , etj .
+1	Në	O	-	-
+2	këtë	O	-	-
+3	kuadër	O	-	-
+4	,	O	-	-
+5	ai	O	-	-
+6	theksonte	O	-	-
+7	rëndësinë	O	-	-
+8	dhe	O	-	-
+9	përparësitë	O	-	-
+10	që	O	-	-
+11	ka	O	-	-
+12	edukimi	O	-	-
+13	dhe	O	-	-
+14	arsimimi	O	-	-
+15	jashtëinstitucional	O	-	-
+16	,	O	-	-
+17	siç	O	-	-
+18	janë	O	-	-
+19	karakteri	O	-	-
+20	i	O	-	-
+21	drejtpërdrejtë	O	-	-
+22	i	O	-	-
+23	tij	O	-	-
+24	,	O	-	-
+25	vitaliteti	O	-	-
+26	dhe	O	-	-
+27	efikasiteti	O	-	-
+28	i	O	-	-
+29	tij	O	-	-
+30	,	O	-	-
+31	etj	O	-	-
+32	.	O	-	-
+
+# sent_id = as-test-60
+# text = Zhan Zhak Ruso kishte një botëkuptim të ngjashëm me Djuin për sa i përket procesit të edukimit .
+1	Zhan	B-PER	-	both
+2	Zhak	I-PER	-	both
+3	Ruso	I-PER	-	both
+4	kishte	O	-	-
+5	një	O	-	-
+6	botëkuptim	O	-	-
+7	të	O	-	-
+8	ngjashëm	O	-	-
+9	me	O	-	-
+10	Djuin	B-PER	-	both
+11	për	O	-	-
+12	sa	O	-	-
+13	i	O	-	-
+14	përket	O	-	-
+15	procesit	O	-	-
+16	të	O	-	-
+17	edukimit	O	-	-
+18	.	O	-	-
+

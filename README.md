@@ -13,7 +13,8 @@ Named-entity annotation of the Universal Dependencies treebank
 File: `sq_tsa-ud-test.iob2`, in the layout of the other UNER datasets: token id, token,
 UNER label (IOB2), original label (`-`), annotator. Sentences, sentence ids, tokens and
 split are UD's (release r2.18; TSA has a test split only). Tokens are UD's syntactic words,
-and `# text` is those words joined by spaces, as in the other UNER datasets built on UD.
+and `# text` is those words joined by spaces, as in some other UNER datasets; UD's original
+text is in the treebank itself.
 
 The annotator column is `-` on words outside a name; on names it is `both` where the two
 annotators agreed, or the id of the annotator whose label was kept. The annotator ids are
